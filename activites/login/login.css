@@ -1,0 +1,292 @@
+    @import url('https://fonts.googleapis.com/css2?family=Mulish:wght@200;300;400;500;600;700;800&display=swap');
+
+    /* --- Reset and Base --- */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: 'Mulish', sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        min-height: 100vh;
+        overflow: hidden;
+
+
+    }
+
+    .container {
+        width: 40%;
+        height: 430px;
+        display: flex;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px,
+            rgba(0, 0, 0, 0.22) 0px 10px 10px;
+        position: relative;
+        transition: all 1s ease;
+        background-color: rgba(255, 255, 255, 0.95);
+
+
+    }
+
+    /* --- Form Section --- */
+    .box {
+        width: 50%;
+        height: 100%;
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #fff;
+        transition: all 1s ease;
+        z-index: 2;
+        overflow: hidden;
+        overflow-y: auto;
+    }
+
+    .container:hover {
+        transform: translateY(-8px);
+        box-shadow: rgba(0, 0, 0, 0.2) 0px 15px 30px;
+    }
+
+    .container.active .box {
+        transform: translateX(100%);
+    }
+
+    .form {
+        position: absolute;
+        width: 500px;
+        padding: 20px;
+        text-align: center;
+        transition: all 0.8s ease;
+        max-height: 100%;
+    }
+
+    .form h3 {
+        font-weight: 700;
+        font-size: 32px;
+        color: #333;
+    }
+
+    .form span {
+        display: block;
+        margin-top: 10 px;
+        color: #666;
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+
+    /* Sign In visible by default */
+    .form.signIn {
+        opacity: 1;
+        z-index: 5;
+    }
+
+    .form.singnUp img {}
+
+    /* Sign Up hidden initially */
+    .form.signUp {
+        opacity: 0;
+        z-index: 1;
+    }
+
+    /* Switch on active state */
+    .container.active .form.signIn {
+        opacity: 0;
+        z-index: 1;
+    }
+
+    .container.active .form.signUp {
+        opacity: 1;
+        z-index: 5;
+
+    }
+
+    /* --- Input fields na belong --- */
+    .type {
+        position: relative;
+    }
+
+    .emailicon{
+
+        height: 20px !important;
+        width: 20px;
+    }
+    .type img {
+       position: absolute;
+       right: 10px;
+       top: 10px;
+       width: 24x;
+       height: 24px;
+       cursor: pointer;
+    
+    }
+
+    .type input,
+    .form-control,
+    .form-select {
+        border-radius: 15px !important;
+
+    }
+
+    .type input {
+        width: 100%;
+        height: 40px;
+        border: none;
+        outline: none;
+        background-color: #f0f0f0;
+        border-radius: 8px;
+        padding: 0 15px;
+        font-size: 16px;
+        margin-bottom: 15px;
+        transition: 0.3s ease;
+    }
+
+    .type input:focus {
+        background-color: #fff;
+        border: 1.5px solid black !important;
+    }
+
+    /* --- Sa buttons na belong --- */
+    .btn {
+        outline: none;
+        font-weight: 600;
+        border-radius: 25px;
+        transition: 0.3s ease;
+    }
+
+    .btn.bkg {
+        background-color: black;
+        color: #fff;
+        border: none;
+        padding: 12px 50px;
+    }
+
+    .btn.bkg:hover {
+        background-color: #666;
+        color: white;
+    }
+
+    .btnSign-in,
+    .btnSign-up {
+        border: 1px solid white !important;
+        background: transparent;
+        /* pwede wala ning transparent */
+        color: #fff !important;
+        padding: 12px 45px;
+    }
+
+    .btnSign-in:hover,
+    .btnSign-up:hover {
+        background-color: rgba(255, 255, 255, 0.2);
+    }
+
+    /* --- Forgot Password --- */
+    .forgot {
+        font-weight: 500;
+        color: #666;
+        cursor: pointer;
+        margin-bottom: 20px;
+    }
+
+    /* --- Overlay section na belong --- */
+
+    .overlay-video {
+        width: 100%;
+
+    }
+
+    .overlay {
+        width: 50%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: absolute;
+        right: 0;
+        top: 0;
+        transition: transform 1s ease;
+        color: #fff;
+        z-index: 1;
+    }
+
+    .container.active .overlay {
+        transform: translateX(-100%);
+    }
+
+    /* --- Overlay Pages --- */
+    .page {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        padding: 60px 30px;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        transition: opacity 0.8s ease;
+    }
+
+    .page h3 {
+        font-size: 36px;
+        margin-bottom: 10px;
+        font-weight: 700;
+    }
+
+    .page p {
+        font-size: 16px;
+        max-width: 300px;
+        margin-bottom: 20px;
+    }
+
+    .page.page_signIn {
+        opacity: 1;
+        z-index: 2;
+    }
+
+    .page.page_signUp {
+        opacity: 0;
+        z-index: 1;
+    }
+
+    .container.active .page.page_signIn {
+        opacity: 0;
+        z-index: 1;
+    }
+
+    .container.active .page.page_signUp {
+        opacity: 1;
+        z-index: 2;
+    }
+
+    /* --- Responsive --- */
+    @media (max-width: 992px) {
+        .container {
+            width: 90%;
+            flex-direction: column;
+            height: auto;
+        }
+
+        .box,
+        .overlay {
+            width: 100%;
+            height: auto;
+            transform: none !important;
+            position: relative;
+        }
+
+        .overlay {
+            padding: 30px;
+        }
+
+        .btnSign-in,
+        .btnSign-up {
+            margin-top: 20px;
+        }
+    }

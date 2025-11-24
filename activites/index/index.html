@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculate Page</title>
+</head>
+<body>
+    <form action="<?php echo $_SERVER['PHP_SELF'] ?>" method="post">
+        <label for="val1">Enter value 1:</label>
+        <input type="number" name="val1" required><br>
+        <label for="val2">Enter value 2:</label> 
+         <input type="number" name="val2" required><br>  
+         <select name="calType">
+            <option value="+">+</option>
+            <option value="-">-</option>
+            <option value="x">x</option>
+            <option value="/">/</option>
+         </select><br>
+        <input type="submit" value="CALCULATE">  
+    </form>
+    <?php
+    if($_SERVER["REQUEST_METHOD"] == "POST"){
+        $val1 = $_POST['val1'];
+        $val2 = $_POST['val2'];
+        $calType = $_POST['calType'];
+        $result = 0;
+        switch($calType){
+            case '+':
+                $result = $val1 + $val2;
+                break;
+            case '-':
+                $result = $val1 - $val2;
+                break;
+            case 'x':
+                $result = $val1 * $val2;
+                break;
+            case '/':
+                $result = $val1 / $val2;
+                break;
+        } 
+        echo "result: $result <br>"; 
+    }
+    ?>
+ 
+</body>
+</html>

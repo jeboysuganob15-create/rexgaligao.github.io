@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- link css -->
+    <link rel="stylesheet" href="login.css">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login / Register Form</title>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="box">
+            <img src="images/">
+
+            <div class="form signIn">
+
+                <h3>Sign In</h3>
+
+                <form id="login_form">
+                    <div class="type">
+                        <input type="email" placeholder="Email" id="loginEmail" required>
+                        <img src="images/emailicon-removebg-preview.png" class="emailicon">
+                    </div>
+
+                    <div class="type">
+                        <input type="password" placeholder="Password" id="loginPassword" required>
+                        <img src="images/close eyecon1.png" id="eyeconpass">
+
+                    </div>
+
+
+                    <button class="btn bkg">Sign In</button>
+                </form>
+            </div>
+
+            <div class="form signUp">
+
+                <h3>Sign Up</h3>
+
+
+                <form id="register_form">
+                    <div class="mb-3">
+                        <label for="registerName" class="form-label">Full Name</label>
+                        <input type="text" class="form-control" id="registerName" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="registerEmail" class="form-label">Email Address</label>
+                        <input type="email" class="form-control" id="registerEmail" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="registerPassword" class="form-label">Password</label>
+                        <input type="password" class="form-control" id="registerPassword" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="registerBusiness" class="form-label">Business Name</label>
+                        <input type="text" class="form-control" id="registerBusiness" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="registerSector" class="form-label">Sector</label>
+                        <select class="form-select" id="registerSector" required>
+                            <option value="">Select Sector</option>
+                            <option value="fisheries">Fisheries</option>
+                            <option value="aquaculture">Aquaculture</option>
+                            <option value="maritime-transport">Maritime Transport</option>
+                            <option value="coastal-tourism">Coastal Tourism</option>
+                            <option value="marine-biotechnology">Marine Biotechnology</option>
+                            <option value="ocean-energy">Ocean Energy</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn btn-dark w-50">Register</button>
+                </form>
+
+                <div class="text-center mt-3">
+                    <a href="#">Already have an account? Login here</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="overlay">
+            <video class="overlay-video" autoplay loop muted>
+                <source src="images/From KlickPin CF Im in love with this🕊💦 in 2025 _ Im in love Love.mp4">
+            </video>
+            <div class="page page_signIn">
+
+                <h3>Welcome!</h3>
+                <p>Please login according to your account if you dont't have an account please Signup</p>
+                <button class="btn btnSign-in">Sign Up <i class="bi bi-arrow-right"></i></button>
+            </div>
+
+            <div class="page page_signUp">
+                <h3>Welcome to signup</h3>
+                <p>Please fill up the form properly to create an account</p>
+                <button class="btn btnSign-up"><i class="bi bi-arrow-left"></i> Sign In</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="java.js"></script>
+</body>
+
+</html>

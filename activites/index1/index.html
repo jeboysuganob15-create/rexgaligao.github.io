@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Homepage</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+  <style>
+    .videobg {
+      width: 100%;
+      height: 350px;
+      object-fit: cover;
+      /* ensures the video covers the box */
+      border-radius: 10px;
+    }
+
+
+    .resource-logo {
+      width: 300px;
+      /* increased size */
+      height: auto;
+      display: block;
+    }
+
+
+
+    .resource-bg {
+      background-color: #0b1c2a;
+    }
+
+
+
+    /* NEWS SECTION */
+
+
+
+    #news h1 {
+
+      font-family: 'Playfair Display', serif;
+
+      font-size: 2rem;
+      font-weight: bold;
+      color: white;
+      background-color: #e30613;
+    }
+
+    #news p {
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+
+    #news img {
+      .resource-bg {
+        position: relative;
+        width: 100%;
+        height: 400px;
+        /* adjust height */
+        overflow: hidden;
+      }
+
+      .resource-bg video {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        /* makes it cover like background */
+      }
+
+      max-height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    #news h5 {
+      color: #0d3b66;
+      /* dark blue tone */
+    }
+
+    #news a {
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    #news a:hover {
+      color: #0056b3;
+      text-decoration: underline;
+    }
+
+
+    #directory .card-title {
+      color: #000;
+      /* make titles black */
+      font-size: 1.2rem;
+      /* slightly bigger for names */
+      font-weight: 600;
+      /* bold */
+    }
+
+    #directory .card-text {
+      color: #333;
+      /* dark gray for description */
+      font-size: 0.95rem;
+      /* a bit smaller than title */
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.7);
+      border-radius: 15px;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      margin-top: 50px;
+      border: 1px solid white;
+
+
+
+    }
+
+
+    .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+      color: #0d3b66;
+    }
+
+    .card img {
+      width: 100%;
+      /* full width inside card */
+      height: 250px;
+      /* same height for all images */
+      object-fit: cover;
+      /* crop the image nicely without stretching */
+      border-top-left-radius: 15px;
+      border-top-right-radius: 15px;
+    }
+
+    .icon {
+      margin-top: 20px;
+    }
+
+    .icon a {
+      color: white;
+      font-size: 2rem;
+      margin: 0 10px;
+      display: inline-block;
+      transition: transform 0.3s ease, color 0.3s ease;
+    }
+
+    .icon a:hover {
+      color: lightblue;
+      transform: scale(1.2);
+    }
+
+    .hover-img {
+      width: 300px;
+      height: 250px;
+      object-fit: cover;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      border-radius: 40px;
+      margin: 15px;
+
+    }
+
+    .hover-img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    }
+
+
+
+    .background {
+      background-size: cover;
+      background-position: center;
+      width: 100%;
+      height: 100px;
+      /* adjust as needed */
+      margin: 0;
+    }
+
+    p {
+      color: white;
+      font-size: 1.0 rem;
+      z-index: 2;
+      text-align: center;
+      margin-top: 15px;
+    }
+
+    h1 {
+      font-family: 'Poppins', sans-serif;
+      color: white;
+      font-size: 2rem;
+      z-index: 1;
+      text-align: center;
+      margin-top: 15px;
+    }
+
+    .overlay-gif {
+      background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('bgseawall.gif') center/cover no-repeat;
+      height: 600px;
+      color: white;
+      text-shadow: 0 0 10px rgba(0, 0, 0, 0.7);
+    }
+
+    .overlay-gif h1 {
+      font-size: 3rem;
+      text-transform: uppercase;
+    }
+
+    .overlay-gif p {
+      font-size: 1.2rem;
+    }
+
+    .overlay-gif .btn-primary {
+      background: linear-gradient(45deg, #00bfff, #1e90ff);
+      border: none;
+    }
+
+
+    .Logo1 {
+      width: 345px;
+      height: 195px;
+
+    }
+
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 10;
+      height: 150px;
+      background-color: rgba(0, 0, 0, 0.6);
+    }
+
+    .navbar .nav-link {
+      color: white;
+    }
+
+    .navbar .nav-link:hover {
+      color: lightblue;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark ">
+    <div class="container">
+      <img src="logoLogo.png" alt="logo1" class="Logo1" />
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navmenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#directory">Directory</a></li>
+          <li class="nav-item"><a class="nav-link" href="#news">News</a></li>
+          <li class="nav-item"><a class="nav-link" href="#resource">Resources</a></li>
+          <li class="nav-item"><a class="nav-link" href="#login">Login</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Overlay with GIF background -->
+  <div class="overlay overlay-gif d-flex flex-column justify-content-center align-items-center text-center">
+    <h1>Welcome to Our Blue Economy Portal</h1>
+    <p>Connecting communities for a sustainable ocean future</p>
+    <a href="#about" class="btn btn-primary mt-3">Learn More</a>
+  </div>
+
+  <!-- Full-width background image with fixed height -->
+  <div class="background">
+    <img src="panabobg.jpg" style="width: 100%; height: 600px; object-fit: cover;" />
+  </div>
+  <div id="about" class="About text-center">
+    <h1>ABOUT</h1>
+    <p>
+      Dive into the About section to discover the story,<br>
+      spirit, and driving force behind our journey toward a thriving blue future.
+    </p>
+
+    <!-- Image gallery -->
+    <img src="coral.jpg" alt="Sea Image 1" class="hover-img" />
+    <img src="fish.jpg" alt="Sea Image 2" class="hover-img" />
+    <img src="mangrove.jpg" alt="Sea Image 3" class="hover-img" />
+
+    <div class="icon">
+      <a href="https://facebook.com" target="_blank">
+        <i class="fab fa-facebook"></i>
+      </a>
+
+      <a href="https://instagram.com" target="_blank">
+        <i class="fab fa-instagram"></i>
+      </a>
+
+
+      <a href="https:/twitter.com" target="_blank">
+        <i class="fab fa-twitter"></i>
+      </a>
+    </div>
+
+    <div id="directory" class="container mt-5">
+      <h1 class="text-center mb-4 text-dark">Directory</h1>
+      <p class="text-center text-dark">Meet our members, organizations, and partners working for a sustainable blue
+        future.</p>
+      <div class="row">
+        <!-- Card 1 -->
+        <div class="col-md-3  mb-4">
+          <div class="card">
+            <img src="dr1.jfif" class="card-img-top" alt="Member 1">
+            <div class="card-body text-center">
+              <h5 class="card-title">Youth leadership & marine conservation</h5>
+              <p class="card-text">Technology Business Incubator</p>
+            </div>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="col-md-3 mb-4">
+          <div class="card">
+            <img src="dr21.png" class="card-img-top" alt="Member 2">
+            <div class="card-body text-center">
+              <h5 class="card-title">Blue energy</h5>
+              <p class="card-text">Organization Partner - Blue Energy</p>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="col-md-3 mb-4">
+          <div class="card">
+            <img src="dr4.jpg" class="card-img-top" alt="Member 2">
+            <div class="card-body text-center">
+              <h5 class="card-title">BEAR-NMC</h5>
+              <p class="card-text">Organization Partner - Blue Energy</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-md-3 mb-4">
+          <div class="card">
+            <img src="dr5.jpg" class="card-img-top" alt="Member 3">
+            <div class="card-body text-center">
+              <h5 class="card-title">Panabo City Agriculture Office (CAGRO-Panabo)</h5>
+              <p class="card-text">	Local government office</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="news" class="container mt-5">
+
+      <h1 class="text-center mb-4 text-white ">News & Events</h1>
+      <p class="text-center text-dark">ABS-CBN ni baii Nag babagang balita</p>
+
+      <hr>
+      <video class="videobg" muted autoplay loop>
+        <source src="SnapTik-dot-Kim-4d00b94043676147798b85d0558e84b0.mp4" type="video/mp4">
+      </video>
+      <hr>
+
+      <div class="row ">
+        <!-- News 1-->
+        <div class="col-md-4 mb-4">
+          <div class="card  card2">
+            <img src="news1.jpg" class="card-img-top" alt="News 1">
+            <div class="card-body text-center">
+              <h5 class="card-title">Coral Planting Event</h5>
+              <p class="card-text text-dark">Our youth leaders joined a community effort to restore coral reefs in
+                Panabo City.</p>
+              <a href="https://hilo.hawaii.edu/chancellor/stories/2025/08/11/keaukaha-community-coral-celebration/"
+                class="btn btn-primary">Read More</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- News  2 -->
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="news2.jpg" class="card-img-top" alt="News 2">
+            <div class="card-body text-center">
+              <h5 class="card-title">Blue Economy Workshop</h5>
+              <p class="card-text text-dark">Local organizations gathered to discuss sustainable energy and coastal
+                development.</p>
+              <a href="https://theaseanmagazine.asean.org/article/4th-asean-india-workshop-on-blue-economy-partnership-to-safeguard-our-oceans-and-seas/"
+                class="btn btn-primary">Read More</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- News 3 -->
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="news3.png" class="card-img-top" alt="News 3">
+            <div class="card-body text-center">
+              <h5 class="card-title">Mangrove Clean-Up Drive</h5>
+              <p class="card-text text-dark">Volunteers conducted a successful clean-up activity to protect local
+                mangroves.</p>
+              <a href="https://bataan.gov.ph/news/bataan-youth-launch-clean-up-drive/" class="btn btn-primary">Read
+                More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <hr>
+
+    <!--Column2-->
+    <div class="container mt-5">
+      <h1 class="text-center mb-4">News</h1>
+      <div class="row">
+        <!-- News 4 -->
+        <div class="col-md-4 mb-4">
+          <div class="card h-100">
+            <img src="news4.jpg" class="card-img-top" alt="News 1">
+
+            <div class="card-body">
+              <h5 class="card-title">Philippines ocean economy hits P1 trillion in 2024</h5>
+              <p class="card-text text-dark">The Philippine Statistics Authority reported that the ocean economy reached
+                ₱1.01 trillion in 2024, up 4.7% from ₱962.49 billion in 2023.</p>
+              <a href="https://www.philstar.com/business/2025/09/21/2474252/philippines-ocean-economy-hits-p1-trillion-2024"
+                class="btn btn-primary">Read More</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- News 5-->
+        <div class="col-md-4 mb-4">
+          <div class="card h-100">
+            <img src="new5.jpg" class="card-img-top" alt="News 2">
+            <div class="card-body">
+              <h5 class="card-title">PH holds vast potential for blue economy development, say experts</h5>
+              <p class="card-text text-dark">The Philippines, with most of its territory as marine waters, can drive
+                growth by sustainably using marine resources and developing its blue economy.</p>
+              <a href="https://www.pids.gov.ph/details/news/press-releases/ph-holds-vast-potential-for-blue-economy-development-say-experts"
+                class="btn btn-primary">Read More</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- news 6-->
+        <div class="col-md-4 mb-4">
+          <div class="card h-100">
+            <img src="news6.jpg" class="card-img-top" alt="News 3">
+            <div class="card-body">
+              <h5 class="card-title">Groups call for PH inclusive blue economy</h5>
+              <p class="card-text text-dark">Various stakeholders held a multi-sectoral dialogue with the aim to
+                integrate inputs for the country’s transition towards an “inclusive blue economy.”</p>
+              <a href="https://www.gmanetwork.com/news/money/economy/942502/groups-call-for-ph-inclusive-blue-economy/story/#google_vignette"
+                class="btn btn-primary">Read More</a>
+            </div>
+          </div>
+        </div>
+
+        <hr class="mt-5">
+        <!---Column3-->
+        <!-- News 7-->
+        <div class="col-md-4 mb-4">
+          <div class="card h-100">
+            <img src="news7.jpg" class="card-img-top" alt="News 4">
+            <div class="card-body">
+              <h5 class="card-title">UK, PH partner to advance blue economy, protect nature</h5>
+              <p class="card-text text-dark">The United Kingdom reaffirmed its partnership with the Philippines to
+                promote
+                sustainable development, ocean protection, and renewable energy under the blue economy.
+              </p>
+              <a href="https://thephilbiznews.com/2025/09/02/uk-ph-partner-to-advance-blue-economy-protect-nature/"
+                class="btn btn-primary">Read More</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- News 8 -->
+        <div class="col-md-4 mb-4">
+          <div class="card h-100">
+            <img src="news8.jpeg" class="card-img-top" alt="News 5">
+            <div class="card-body">
+              <h5 class="card-title">Panaon Island turns to ‘blue economy’ as seascape bill awaits signing</h5>
+              <p class="card-text text-dark">Panaon Island eyes ‘blue economy’ shift as seascape bill awaits signing
+                Communities in Panaon Island are gearing up for science-based, sustainable livelihoods while awaiting
+                the passage of the seascape bill.</p>
+              <a href="https://newsinfo.inquirer.net/2100900/panaon-island-turns-to-blue-economy-as-seascape-bill-awaits-signing-2"
+                class="btn btn-primary">Read More</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- News 9 -->
+        <div class="col-md-4 mb-4">
+          <div class="card h-100">
+            <img src="" class="card-img-top" alt="News 6">
+            <div class="card-body">
+              <h5 class="card-title">Gov’t urged to tap blue economy for nat’l dev’t/h5>
+                <p class="card-text text-dark">Former NEDA director Cielito Habito called for a strategic shift in
+                  development, urging policymakers to tap the Philippines’ vast marine and water resources to unlock the
+                  blue economy’s potential.
+                </p>
+                <a href="https://www.sunstar.com.ph/davao/govt-urged-to-tap-blue-economy-for-natl-devt"
+                  class="btn btn-primary">See more</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+
+    <!-- Resources -->
+    <div class="resource-bg">
+      <div id="resource" class="container my-5 text-white ">
+
+        <h1 class="text-center mb-4">Resources</h1>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100">
+              <div class="card-body text-center">
+                <h5 class="card-title">Marine Conservation Guide</h5>
+                <p class="card-text">Learn the basics of coral reef protection, marine biodiversity, and sustainable
+                  fishing practices.</p>
+                <a href="https://www.marineconservation.org" target="_blank" class="btn btn-primary">View Resource</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100">
+              <div class="card-body text-center">
+                <h5 class="card-title">Blue Economy Toolkit</h5>
+                <p class="card-text">Download toolkits and strategies to help local communities manage coastal
+                  resources.</p>
+                <a href="https://blueeconomy.org/toolkit" target="_blank" class="btn btn-primary">View Resource</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100">
+              <div class="card-body text-center">
+                <h5 class="card-title">Youth Leadership Handbook</h5>
+                <p class="card-text">Empowering the next generation to take action in sustainability and marine
+                  protection.</p>
+                <a href="https://youth4oceans.org" target="_blank" class="btn btn-primary">View Resource</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Login Section -->
+    <div id="login" class="container my-5">
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+          <div class="card shadow-lg border-0 rounded-3 overflow-hidden">
+            <div class="row g-0">
+
+              <div class="col-md-6 p-4 bg-white">
+                <h2 class="mb-4 text-center">Login</h2>
+                <form>
+                  <div class="mb-3">
+                    <input type="email" class="form-control" placeholder="Email Address" required>
+                  </div>
+                  <div class="mb-3">
+                    <input type="password" class="form-control" placeholder="Password" required>
+                  </div>
+                  <div class="d-flex justify-content-between mb-3">
+                    <div>
+                      <input type="checkbox" id="remember">
+                      <label for="remember">Remember me</label>
+                    </div>
+                  </div>
+                  <button type="submit" class="btn btn-primary w-100">Login</button>
+                </form>
+
+              </div>
+
+
+              <div class="col-md-6 d-flex align-items-center justify-content-center bg-primary p-4">
+                <div class="text-center">
+                  <img src="logoLogo.png" alt="Login Illustration" class="img-fluid mb-3" style="max-height: 200px;">
+                  <h5 class="text-white">Check Your Project Progress</h5>
+                  <p class="text-white">
+                    Keep track of your activities, manage resources, and stay updated.
+                  </p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <footer class="bg-dark text-white text-center  py-3">
+      <p class="mb-0 ">&copy; 2025 Sustainable Blue Economy Network. All rights reserved.</p>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
